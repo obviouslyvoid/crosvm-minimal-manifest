@@ -5,6 +5,8 @@
           review="https://android-review.googlesource.com/" />
   <remote name="droidvm"
           fetch="https://github.com/Droid-VM/" />
+  <remote name="xclipse"
+          fetch="https://github.com/obviouslyvoid/" />
   <remote name="crosvm-android"
           fetch="https://github.com/Crosvm-Android/" />
 
@@ -135,9 +137,9 @@
 
   <!-- Droid-VM forks -->
   <project path="hardware/google/gfxstream" name="gfxstream" remote="droidvm" revision="droidvm" />
-  <project path="external/crosvm" name="crosvm" remote="droidvm" revision="droidvm" />
+  <project path="external/crosvm" name="crosvm" remote="xclipse" revision="droidvm" />
   <project path="packages/modules/Virtualization" name="Virtualization" remote="droidvm" revision="droidvm" />
-  <project path="external/virglrenderer" name="virglrenderer" remote="droidvm" revision="droidvm" />
+  <project path="external/virglrenderer" name="virglrenderer" remote="xclipse" revision="droidvm" />
   <project path="external/libvncserver" name="libvncserver" remote="droidvm" revision="droidvm" />
   <!-- AOSP's libzstd names who may depend on it, and crosvm's disk is not on that list
        (nor is fs_mgr/libsnapshot, which already depended on it). Visibility is declared by
