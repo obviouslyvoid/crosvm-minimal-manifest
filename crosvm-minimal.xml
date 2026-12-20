@@ -94,7 +94,7 @@
   <project path="external/starlark-go" name="platform/external/starlark-go" />
   <project path="external/minijail" name="platform/external/minijail" />
   <project path="external/mesa3d" name="platform/external/mesa3d" />
-  <project path="external/virtio-media" name="platform/external/virtio-media" />
+  <project path="external/virtio-media" name="virtio-media" remote="droidvm" revision="droidvm" />
   <project path="external/vm_tools/p9"
            name="platform/external/vm_tools/p9"
            revision="main" />
@@ -131,7 +131,7 @@
     <linkfile src="root.bp" dest="Android.bp" />
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
-  <project path="external/rust/crates/v4l2r" name="v4l2r" remote="crosvm-android" />
+  <project path="external/rust/crates/v4l2r" name="v4l2r" remote="droidvm" revision="android16-qpr2-release" />
   <project path="external/libjpeg-turbo" name="libjpeg-turbo" remote="crosvm-android" />
   <project path="external/sqlite" name="sqlite" remote="crosvm-android" />
 
